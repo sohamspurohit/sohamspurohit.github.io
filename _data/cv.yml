@@ -218,4 +218,4 @@ cv:
       - label: Multi-Agent Systems
         details: Multi-Robot Systems (A+), Theory of Complex Systems (A) [U-M]; Distributed Optimization and ML, Decision Analysis and Game Theory [IIT Bombay]
       - label: Learning & Optimization
-        details: Reinforcement Learning Theory (A) [U-M]; Optimization, Deep Learning: Theory and Practice, Introduction to Machine Learning [IIT Bombay]
+        details: "Reinforcement Learning Theory (A) [U-M]; Optimization, Deep Learning: Theory and Practice, Introduction to Machine Learning [IIT Bombay]"
