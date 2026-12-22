@@ -23,19 +23,17 @@ latest_posts:
   enabled: false
 ---
 
-I am a Ph.D. student in Mechanical Engineering at the University of Michigan – Ann Arbor, where I am pursuing a Graduate Certificate in Computational Discovery and Engineering and working in the [Epureanu Research Group](https://epureanu.engin.umich.edu/) and the [Automotive Research Center](https://arc.engin.umich.edu/). I hold an M.S. in Robotics from the University of Michigan (2024) and a B.Tech. in Mechanical Engineering with Honors (Minor in AI and Data Science) from the Indian Institute of Technology Bombay (2023).
+I am a Ph.D. student in Mechanical Engineering at the University of Michigan – Ann Arbor, working in the [Epureanu Research Group](https://epureanu.engin.umich.edu/) and the [Automotive Research Center](https://arc.engin.umich.edu/).
 
-My research aims to make autonomous multi-robot systems safe and reliable in unstructured, uncertain, and adversarial environments. I work at the intersection of **control theory**, **multi-agent decision-making**, and **machine learning**, with an emphasis on methods that come with provable safety and performance guarantees. I am particularly motivated by how learned and data-driven components—from learned dynamical models to foundation models—can be integrated into the planning and control of robot teams without sacrificing safety or reliability.
+My research focuses on safe and reliable autonomous multi-robot systems in unstructured, uncertain, and adversarial environments—working at the intersection of **control theory**, **multi-agent decision-making**, and **machine learning** to integrate learned models and foundation models into robot teams with provable guarantees.
 
-## Research Themes
-
-- **Control** — nonlinear and optimal control, reachability analysis, data-driven state estimation, and model predictive control
-- **Planning** — language-conditioned mission planning, kinodynamic planning, and receding-horizon optimization
-- **Multi-Agent Systems** — heterogeneous robot teams, hierarchical reinforcement learning, task allocation, and coverage control
+Previously, I earned an M.S. in Robotics from the University of Michigan (2024) and a B.Tech. in Mechanical Engineering with Honors (Minor in AI and Data Science) from the Indian Institute of Technology Bombay (2023).
 
 ## Highlights
 
-- **Feb 2026** — Selected as a **Finalist** in the EGS 3-Minute Thesis Competition (amongst the top 22 Ph.D. students at the University of Michigan).
-- **2026** — Co-authored contributor to [*A benchmark of expert-level academic questions to assess AI capabilities*](https://doi.org/10.1038/s41586-025-09962-4), published in *Nature* (vol. 649, pp. 1139–1146).
-- **2025** — Published [*Simultaneous design of reconfigurable manufacturing systems and their production plans using hierarchical reinforcement learning*](https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770) in *CIRP Annals*, presented at the CIRP General Assembly in Stockholm.
-- **2025–2026** — Presented at the **ARC Annual Program Review** (Ann Arbor, USA) on our Automotive Research Center grant (*110,000 USD awarded, primary author of white paper and proposal*).
+- **June 2026** — Presented at the **ARC Annual Program Review**.
+- **Feb 2026** — Finalist at the **EGS 3-Minute Thesis (3MT)** Competition and gave a talk.
+- **April 2025** — *CIRP Annals* paper published.
+- **December 2024** — Presented [*Reachable Sets of Homogeneous Polynomial Dynamical Systems Using Exact Solutions*](https://ieeexplore.ieee.org/document/10535389) at **CDC** in Milan, Italy.
+- **May 2024** — *IEEE Control Systems Letters (L-CSS)* paper published.
+- **June 2023** — *ECC* paper presented in Bucharest, Romania.

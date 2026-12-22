@@ -1,0 +1,21 @@
+{%- if entry.themes -%}
+  {%- assign theme_list = entry.themes | split: ',' -%}
+  <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.25rem; margin-bottom: 0.15rem;">
+    {%- for raw_theme in theme_list -%}
+      {%- assign theme = raw_theme | strip -%}
+      {%- assign theme_key = theme | downcase -%}
+      {%- if theme_key == 'control' -%}
+        {%- assign badge_style = 'background-color: #e1f5fe; color: #0277bd; border: 1px solid #b3e5fc;' -%}
+      {%- elsif theme_key == 'planning' -%}
+        {%- assign badge_style = 'background-color: #e0f2f1; color: #00695c; border: 1px solid #b2dfdb;' -%}
+      {%- elsif theme_key == 'multi-agent' -%}
+        {%- assign badge_style = 'background-color: #fff3e0; color: #bf5b04; border: 1px solid #ffe0b2;' -%}
+      {%- else -%}
+        {%- assign badge_style = 'background-color: #f1f5f9; color: #334155; border: 1px solid #cbd5e1;' -%}
+      {%- endif -%}
+      <span style="display: inline-block; padding: 0.1rem 0.5rem; border-radius: 0.25rem; font-size: 0.72rem; font-weight: 600; line-height: 1.4; {{ badge_style }}">
+        {{- theme -}}
+      </span>
+    {%- endfor -%}
+  </div>
+{%- endif -%}
