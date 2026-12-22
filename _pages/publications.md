@@ -2,12 +2,14 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Publications, conference proceedings, and manuscripts under review or in preparation. Also available on <a href="https://scholar.google.com/citations?user=WpQc1IQAAAAJ&hl=en" target="_blank">Google Scholar</a>.
+description: Publications, conference proceedings, and manuscripts under review or in preparation.
 nav: true
 nav_order: 2
 ---
 
 <!-- _pages/publications.md -->
+
+<p>Also available on <a href="https://scholar.google.com/citations?user=WpQc1IQAAAAJ&hl=en" target="_blank">Google Scholar</a>.</p>
 
 {% include bib_search.liquid %}
 
