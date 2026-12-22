@@ -1,0 +1,27 @@
+"Nature":
+  url: https://www.nature.com/
+  color: "#00369f"
+
+"CIRP Annals":
+  url: https://www.sciencedirect.com/journal/cirp-annals
+  color: "#00695c"
+
+"IEEE L-CSS":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7782633
+  color: "#00629b"
+
+"ECC":
+  url: https://ieeexplore.ieee.org/xpl/conhome/10178051/proceeding
+  color: "#4a148c"
+
+"IEEE RA-L":
+  url: https://www.ieee-ras.org/publications/ra-l
+  color: "#1565c0"
+
+"ACC":
+  url: https://a2c2.org/
+  color: "#6a1b9a"
+
+"IEEE T-ASE":
+  url: https://www.ieee-ras.org/publications/t-ase
+  color: "#2e7d32"

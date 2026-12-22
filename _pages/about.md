@@ -1,29 +1,41 @@
 ---
+layout: about
+title: Home
 permalink: /
-title: ""
-author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
+subtitle: Ph.D. Student in Mechanical Engineering, <a href="https://umich.edu/" target="_blank">University of Michigan – Ann Arbor</a>
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false
+  more_info: >
+    <p><a href="https://epureanu.engin.umich.edu/" target="_blank">Epureanu Research Group</a></p>
+    <p><a href="https://arc.engin.umich.edu/" target="_blank">Automotive Research Center</a></p>
+    <p>Ann Arbor, MI, USA</p>
+
+selected_papers: true
+social: true
+
+announcements:
+  enabled: false
+
+latest_posts:
+  enabled: false
 ---
 
-I am a Ph.D. student in Mechanical Engineering at the University of Michigan, Ann Arbor, where I am part of the [Epureanu Research Group](https://epureanu.engin.umich.edu/) and the [Automotive Research Center](https://arc.engin.umich.edu/). I hold an M.S. in Robotics from the University of Michigan and a B.Tech. in Mechanical Engineering from the Indian Institute of Technology Bombay.
+I am a Ph.D. student in Mechanical Engineering at the University of Michigan – Ann Arbor, where I am pursuing a Graduate Certificate in Computational Discovery and Engineering and working in the [Epureanu Research Group](https://epureanu.engin.umich.edu/) and the [Automotive Research Center](https://arc.engin.umich.edu/). I hold an M.S. in Robotics from the University of Michigan (2024) and a B.Tech. in Mechanical Engineering with Honors (Minor in AI and Data Science) from the Indian Institute of Technology Bombay (2023).
 
-My work sits at the intersection of **dynamics**, **control**, and **decision-making**: I am interested in how we can design and analyze systems that learn, coordinate, and adapt—whether in manufacturing, robotics, or multi-agent settings. I draw on tools from reinforcement learning, nonlinear and optimal control, and applied mathematics, with an emphasis on rigor and interpretability.
+My research aims to make autonomous multi-robot systems safe and reliable in unstructured, uncertain, and adversarial environments. I work at the intersection of **control theory**, **multi-agent decision-making**, and **machine learning**, with an emphasis on methods that come with provable safety and performance guarantees. I am particularly motivated by how learned and data-driven components—from learned dynamical models to foundation models—can be integrated into the planning and control of robot teams without sacrificing safety or reliability.
 
-## Research interests
+## Research Themes
 
-- **Reinforcement learning** — sequential decision-making and policy optimization  
-- **Multi-agent systems** — coordination, cooperation, and emergent behavior  
-- **Control theory** — nonlinear dynamics, reachability, and observer design  
-- **Robotics** — perception, planning, and applications in mobility and manipulation  
+- **Control** — nonlinear and optimal control, reachability analysis, data-driven state estimation, and model predictive control
+- **Planning** — language-conditioned mission planning, kinodynamic planning, and receding-horizon optimization
+- **Multi-Agent Systems** — heterogeneous robot teams, hierarchical reinforcement learning, task allocation, and coverage control
 
-## Experience and affiliations
+## Highlights
 
-I have had the opportunity to work with research and industry groups across academia and R&D, including the **Indian Institute of Technology Bombay**, the **University of Michigan**, the **University of Toronto**, the **Automotive Research Center**, and the **Isuzu Technical Center of America**. These roles have spanned theory, simulation, and implementation in robotics and control.
-
-**[Download my CV (PDF)](https://drive.google.com/file/d/13BfqWtPbbt24fZXGU2n6S3Mi52SGiyiX/view?usp=sharing)** · I am open to collaboration and discussion on related research. Please reach out via the links in the sidebar.
-
-<div class="visitor-map">
-  <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=080808&w=a&t=tt&d=0htbO1aW3-I8XHiS_BNNqtV-BaMFOWnlRk40-OGO_R0&co=ffffff&cmo=3acc3a&cmn=ff5353&ct=808080'></script>
-</div>
+- **Feb 2026** — Selected as a **Finalist** in the EGS 3-Minute Thesis Competition (amongst the top 22 Ph.D. students at the University of Michigan).
+- **2026** — Co-authored contributor to [*A benchmark of expert-level academic questions to assess AI capabilities*](https://doi.org/10.1038/s41586-025-09962-4), published in *Nature* (vol. 649, pp. 1139–1146).
+- **2025** — Published [*Simultaneous design of reconfigurable manufacturing systems and their production plans using hierarchical reinforcement learning*](https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770) in *CIRP Annals*, presented at the CIRP General Assembly in Stockholm.
+- **2025–2026** — Presented at the **ARC Annual Program Review** (Ann Arbor, USA) on our Automotive Research Center grant (*110,000 USD awarded, primary author of white paper and proposal*).

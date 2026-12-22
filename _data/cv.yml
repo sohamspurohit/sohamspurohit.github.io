@@ -1,0 +1,221 @@
+cv:
+  name: Soham Sachin Purohit
+  label: Ph.D. Student in Mechanical Engineering
+  email: sohamsp@umich.edu
+  phone: "(734) 489-3246"
+  website: https://sohamspurohit.github.io
+  summary: >-
+    My research aims to make autonomous multi-robot systems safe and reliable in unstructured, uncertain, and adversarial environments. I work at the intersection of control theory, multi-agent decision-making, and machine learning, with an emphasis on methods that come with provable safety and performance guarantees. I am particularly motivated by the question of how learned and data-driven components, from learned dynamical models to foundation models, can be integrated into the planning and control of robot teams without sacrificing safety or reliability. Long term, I aim to pursue an academic career building rigorous, mathematically grounded foundations for learning-enabled autonomy.
+
+  address:
+    city: Ann Arbor
+    region: MI
+    countryCode: US
+
+  social_networks:
+    - network: Google Scholar
+      username: WpQc1IQAAAAJ
+    - network: ORCID
+      username: 0009-0006-6604-2870
+    - network: LinkedIn
+      username: sohamspurohit
+    - network: GitHub
+      username: sohamspurohit
+
+  sections:
+    Experience:
+      - company: Epureanu Research Group, University of Michigan
+        position: Graduate Student Researcher — Language-Conditioned Mission Planning for Multi-Robot Systems
+        location: Ann Arbor, MI, USA
+        start_date: 2025-02
+        highlights:
+          - Developed a hierarchical planner for off-road autonomous vehicles that grounds natural-language mission context into multi-objective planning, coupling LLM-based reasoning with a kinodynamic global planner (Hybrid A*) and tracking control, validated in high-fidelity simulation.
+          - Developed a closed-loop planning architecture for heterogeneous multi-robot teams in spatiotemporally evolving hazard fields, separating semantic task specification by an LLM from numerical optimization via LP-based task allocation and receding-horizon control.
+          - Incorporated Bayesian belief updates over a PDE-based hazard propagation model for feedback-driven replanning under uncertainty.
+
+      - company: Epureanu Research Group, University of Michigan
+        position: Graduate Student Researcher — Co-design of Multi-agent Systems and their Policies
+        location: Ann Arbor, MI, USA
+        start_date: 2024-09
+        end_date: 2025-12
+        highlights:
+          - Developed a hierarchical reinforcement learning framework that jointly optimizes the configuration of a reconfigurable multi-agent manufacturing system and its task allocation policy, with robustness to disturbances and better computational efficiency than state-of-the-art methods.
+
+      - company: Department of Mechanical Engineering, University of Michigan
+        position: Graduate Student Instructor — ME 440, Intermediate Dynamics and Vibrations
+        location: Ann Arbor, MI, USA
+        start_date: 2024-09
+        end_date: 2024-12
+        highlights:
+          - Helped develop and grade homework and exams for a class of 41 students, and held office hours.
+          - Rated 4.4/5 (5 highest, 1 lowest) for being an "Excellent Teacher" in year-end teaching evaluations.
+
+      - company: Isuzu Technical Center of America
+        position: Advanced Engineering Intern — MPC Powertrain Control
+        location: Plymouth, MI, USA
+        start_date: 2024-05
+        end_date: 2024-08
+
+      - company: ROAHM Lab, University of Michigan
+        position: Graduate Student Researcher — Reachable Sets of Homogeneous Polynomial Dynamical Systems Using Exact Solutions
+        location: Ann Arbor, MI, USA
+        start_date: 2023-08
+        end_date: 2023-12
+        highlights:
+          - Proved order-preserving properties of the exact solutions of orthogonally decomposable homogeneous polynomial dynamical systems (odeco-HPDS) under zero and constant control inputs, reducing reachable set computation to propagating only the generator endpoints of eigenvector-aligned zonotopes.
+          - Developed algorithms for guaranteed zonotopic outer approximations of reachable sets from general initial sets via axis-aligned box decomposition, with a single tunable parameter trading conservatism against computation, and extended them to non-odeco HPDS via a linear state transformation.
+          - Obtained reachable sets up to 2.7× tighter than the state-of-the-art toolbox CORA; the method remained tractable beyond 10 dimensions, where CORA suffered reachable set explosion.
+
+      - company: Department of Systems and Control, IIT Bombay
+        position: Undergraduate Researcher — Range-only Multi-agent Coverage Pattern Generation
+        location: Mumbai, India
+        start_date: 2022-08
+        end_date: 2023-06
+        highlights:
+          - Designed a range-only feedback control law for coverage with two mutually pursuing unicycle robots, without trajectory tracking or a reference path.
+          - Derived initial conditions that guarantee encirclement of a stationary target, and closed-form switching gains that confine coverage to an annulus of prescribed radii.
+
+      - company: Microrobotics Laboratory, University of Toronto
+        position: MITACS Globalink Research Intern — Magnetic Shape Sensing of Continuum Robot Segments
+        location: Toronto, Canada
+        start_date: 2022-05
+        end_date: 2022-07
+        highlights:
+          - Built a test rig validating magnetic shape sensing, reducing bending angle estimation error by 12%.
+
+      - company: Lateetud
+        position: Machine Learning Intern
+        location: Pune, India
+        start_date: 2021-12
+        end_date: 2022-02
+
+      - company: Department of Systems and Control, IIT Bombay
+        position: Undergraduate Researcher — Kalman Filtering on Lie Groups
+        location: Mumbai, India
+        start_date: 2021-05
+        end_date: 2022-05
+        highlights:
+          - Implemented a published observer design on Lie groups for attitude estimation of a ground robot, and characterized its convergence rate, overshoot, and steady-state error across observer gains.
+
+    Education:
+      - institution: University of Michigan – Ann Arbor
+        location: Ann Arbor, MI, USA
+        url: https://umich.edu/
+        area: Mechanical Engineering
+        studyType: Doctor of Philosophy
+        start_date: 2024-08
+        highlights:
+          - "GPA: 4.0/4.0"
+          - Graduate Certificate in Computational Discovery and Engineering
+
+      - institution: University of Michigan – Ann Arbor
+        location: Ann Arbor, MI, USA
+        url: https://robotics.umich.edu/
+        area: Robotics
+        studyType: Master of Science
+        start_date: 2023-08
+        end_date: 2024-12
+        highlights:
+          - "GPA: 4.0/4.0"
+
+      - institution: Indian Institute of Technology Bombay
+        location: Mumbai, India
+        url: https://www.iitb.ac.in/
+        area: Mechanical Engineering with Honors
+        studyType: Bachelor of Technology
+        start_date: 2019-07
+        end_date: 2023-05
+        highlights:
+          - "GPA: 9.11/10"
+          - Minor in Artificial Intelligence and Data Science
+
+    Publications:
+      - title: A benchmark of expert-level academic questions to assess AI capabilities
+        publisher: Nature, vol. 649, pp. 1139–1146, 2026
+        releaseDate: 2026
+        url: https://doi.org/10.1038/s41586-025-09962-4
+        summary: "Center for AI Safety, Scale AI, and HLE Contributors Consortium (includes **S. S. Purohit**)."
+
+      - title: Simultaneous design of reconfigurable manufacturing systems and their production plans using hierarchical reinforcement learning
+        publisher: CIRP Annals, 2025
+        releaseDate: 2025
+        url: https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770
+        summary: "**S. S. Purohit**, A. Kanchi, H. Wu, and B. I. Epureanu. *Themes: Planning, Multi-Agent.*"
+
+      - title: Reachable sets of homogeneous polynomial dynamical systems using exact solutions
+        publisher: IEEE Control Systems Letters, vol. 8, pp. 742–747, 2024
+        releaseDate: 2024
+        url: https://ieeexplore.ieee.org/document/10535389
+        summary: "**S. S. Purohit**, C. Chen, and R. Vasudevan. *Themes: Control.*"
+
+      - title: Coverage patterns generated by two unicycles pursuing each other
+        publisher: 2023 European Control Conference (ECC), Bucharest, Romania, pp. 1–6, 2023
+        releaseDate: 2023
+        url: https://ieeexplore.ieee.org/abstract/document/10178386
+        summary: "**S. S. Purohit** and A. Sinha. *Themes: Control, Multi-Agent.*"
+
+      - title: "CAMO-Plan: Language-guided contextual multi-objective mission planning"
+        publisher: IEEE Robotics and Automation Letters (RA-L), revision submitted
+        summary: "**S. S. Purohit**, S. Rice, I. Wu, J. M. Smereka, D. Gorsich, and B. I. Epureanu. *Themes: Planning.*"
+
+      - title: Koopman-Moment Kalman Filter for data-driven state estimation with arbitrary noise
+        publisher: 2027 American Control Conference (ACC), under review
+        summary: "**S. S. Purohit**, S. Teng, and M. Ghaffari. *Themes: Control.*"
+
+      - title: "Language-conditioned model-predictive multi-agent planning over evolving risk fields: Application to wildfire suppression"
+        publisher: IEEE Transactions on Automation Science and Engineering (T-ASE), in preparation
+        summary: "**S. S. Purohit**, J. M. Smereka, and B. I. Epureanu. *Themes: Planning, Multi-Agent.*"
+
+    Grants:
+      - bullet: "**Predictive Adaptation for Resilient Multi-Domain Operations: Attacking and Defending Against Tipping Points in Coordination** — 110,000 USD awarded by the Automotive Research Center. B. I. Epureanu (PI), **S. S. Purohit** (Graduate Student). Conceptualized and ideated project; primary author of white paper and proposal. Opportunity for yearly renewals, increasing total funding to approximately 350,000 USD."
+
+    Talks and Presentations:
+      - bullet: "**S. S. Purohit**, European Control Conference (ECC), Bucharest, Romania, 2023 — [C1]"
+      - bullet: "**S. S. Purohit**, IEEE Conference on Decision and Control (CDC), Milan, Italy, 2024 — [J3]"
+      - bullet: "B. I. Epureanu (for **S. S. Purohit**), CIRP General Assembly, Stockholm, Sweden, 2025 — [J2]"
+      - bullet: "**S. S. Purohit**, ARC Annual Program Review, Ann Arbor, USA, 2025 and 2026"
+
+    Academic Service:
+      - label: Reviewer
+        details: IEEE T-ASE (4 papers), IEEE L-CSS (1 paper), ECC (1 paper)
+
+    Honors and Awards:
+      - title: Finalist, EGS 3-Minute Thesis Competition
+        date: 2026-02
+        awarder: University of Michigan
+        summary: Amongst the top 22 Ph.D. students.
+
+      - title: IEEE CSS Student Support Award
+        date: 2024-12
+        awarder: IEEE Control Systems Society
+        summary: Conference support for promising students.
+
+      - title: Rackham Travel Grant
+        date: 2024-12
+        awarder: Rackham Graduate School, University of Michigan
+        summary: 1,500 USD.
+
+      - title: Narotam Sekhsaria Undergraduate Excellence Award
+        date: 2023-01
+        awarder: Narotam Sekhsaria Foundation
+        summary: 50,000 INR; top 3 in India.
+
+      - title: MITACS Globalink Research Internship Award
+        date: 2022-05
+        awarder: Mitacs
+        summary: 7,000 USD.
+
+      - title: KVPY Scholarship
+        date: 2019-02
+        awarder: Government of India
+        summary: Top 0.1%; two-time recipient.
+
+    Relevant Coursework:
+      - label: Control & Dynamics
+        details: Applied Optimal Control (A), Model Predictive Control (A), Data-Driven Methods for Control (A+), Hybrid Control (Ongoing) [U-M]; Linear and Nonlinear Systems, Mathematical Structures for Control, Signals and Feedback Systems, Nonlinear Dynamics and Chaos [IIT Bombay]
+      - label: Robotics & Planning
+        details: Mathematics for Robotics (A+), Mobile Robotics (A), Self-Driving Cars (A+), Robotic Systems Laboratory (A) [U-M]; Embedded Control and Robotics [IIT Bombay]
+      - label: Multi-Agent Systems
+        details: Multi-Robot Systems (A+), Theory of Complex Systems (A) [U-M]; Distributed Optimization and ML, Decision Analysis and Game Theory [IIT Bombay]
+      - label: Learning & Optimization
+        details: Reinforcement Learning Theory (A) [U-M]; Optimization, Deep Learning: Theory and Practice, Introduction to Machine Learning [IIT Bombay]
