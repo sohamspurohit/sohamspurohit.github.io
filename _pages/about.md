@@ -35,7 +35,7 @@ Previously, I earned an M.S. in Robotics from the University of Michigan (2024) 
 
 {% include selected_papers.liquid %}
 
-## Highlights
+## highlights
 
 - **February 2026** — Selected as a **Finalist** in the **EGS 3-Minute Thesis (3MT) Competition** (top 22 Ph.D. students) and delivered a talk on my research.
 - **April 2025** — "[Simultaneous design of reconfigurable manufacturing systems and their production plans using hierarchical reinforcement learning](https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770)" published in *CIRP Annals* and presented at the **CIRP General Assembly** in Stockholm, Sweden.
@@ -50,8 +50,13 @@ Previously, I earned an M.S. in Robotics from the University of Michigan (2024) 
     max-width: 260px;
     text-align: center;
   }
+  .visitor-map .mmvst_outer {
+    height: 130px !important;
+  }
   .visitor-map .mmvst_inner {
     margin: 0 auto !important;
+    transform: scale(0.5);
+    transform-origin: top center;
   }
   .visitor-map .clstr_old {
     fill: #2698ba !important;
