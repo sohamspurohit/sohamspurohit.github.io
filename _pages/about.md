@@ -37,10 +37,10 @@ Previously, I earned an M.S. in Robotics from the University of Michigan (2024) 
 
 ## highlights
 
-- **December 2026** — Paper accepted to *IEEE Robotics and Automation Letters (RA-L)*.
-- **February 2026** — Finalist in the **EGS 3-Minute Thesis (3MT)** Competition (top 22 Ph.D. students).
+- **December 2026** — Paper accepted to *RA-L*.
+- **February 2026** — Finalist in the **EGS 3MT** Competition (top 22 Ph.D. students).
 - **April 2025** — [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770) published in *CIRP Annals*; presented at **CIRP General Assembly**, Stockholm, Sweden.
-- **December 2024** — [Paper](https://ieeexplore.ieee.org/document/10535389) published in *IEEE L-CSS* (May 2024) and presented at **CDC**, Milan, Italy.
+- **December 2024** — [Paper](https://ieeexplore.ieee.org/document/10535389) published in *L-CSS* (May 2024) and presented at **CDC**, Milan, Italy.
 - **June 2023** — [Paper](https://ieeexplore.ieee.org/abstract/document/10178386) presented at **ECC**, Bucharest, Romania.
 
 <style>
