@@ -130,6 +130,11 @@ cv:
           - Minor in Artificial Intelligence and Data Science
 
     Publications:
+      - title: "CAMO-Plan: Language-guided contextual multi-objective mission planning"
+        publisher: IEEE Robotics and Automation Letters (RA-L), accepted, December 2026
+        releaseDate: 2026
+        summary: "**S. S. Purohit**, S. Rice, I. Wu, J. M. Smereka, D. Gorsich, and B. I. Epureanu. *Themes: Planning.*"
+
       - title: A benchmark of expert-level academic questions to assess AI capabilities
         publisher: Nature, vol. 649, pp. 1139–1146, 2026
         releaseDate: 2026
@@ -153,10 +158,6 @@ cv:
         releaseDate: 2023
         url: https://ieeexplore.ieee.org/abstract/document/10178386
         summary: "**S. S. Purohit** and A. Sinha. *Themes: Control, Multi-Agent.*"
-
-      - title: "CAMO-Plan: Language-guided contextual multi-objective mission planning"
-        publisher: IEEE Robotics and Automation Letters (RA-L), revision submitted
-        summary: "**S. S. Purohit**, S. Rice, I. Wu, J. M. Smereka, D. Gorsich, and B. I. Epureanu. *Themes: Planning.*"
 
       - title: Koopman-Moment Kalman Filter for data-driven state estimation with arbitrary noise
         publisher: 2027 American Control Conference (ACC), under review

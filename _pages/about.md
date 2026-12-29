@@ -37,6 +37,7 @@ Previously, I earned an M.S. in Robotics from the University of Michigan (2024) 
 
 ## highlights
 
+- **December 2026** — "CAMO-Plan: Language-guided contextual multi-objective mission planning" accepted to *IEEE Robotics and Automation Letters (RA-L)*.
 - **February 2026** — Selected as a **Finalist** in the **EGS 3-Minute Thesis (3MT) Competition** (top 22 Ph.D. students) and delivered a talk on my research.
 - **April 2025** — "[Simultaneous design of reconfigurable manufacturing systems and their production plans using hierarchical reinforcement learning](https://www.sciencedirect.com/science/article/abs/pii/S0007850625000770)" published in *CIRP Annals* and presented at the **CIRP General Assembly** in Stockholm, Sweden.
 - **December 2024** — "[Reachable sets of homogeneous polynomial dynamical systems using exact solutions](https://ieeexplore.ieee.org/document/10535389)" presented at the **IEEE Conference on Decision and Control (CDC)** in Milan, Italy (published in *IEEE Control Systems Letters (L-CSS)*, vol. 8, pp. 742–747, May 2024; supported by the IEEE CSS Student Support Award and a Rackham Travel Grant).
