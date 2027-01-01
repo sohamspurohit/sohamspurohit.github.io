@@ -2,7 +2,6 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Ph.D. Student in Mechanical Engineering, <a href="https://umich.edu/" target="_blank">University of Michigan – Ann Arbor</a>
 
 profile:
   align: right
